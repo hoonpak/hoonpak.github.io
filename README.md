@@ -1,4 +1,4 @@
-# Hun Park — Research Portfolio
+# Hun Park — Portfolio
 
 Static academic website. No installation or build step is required.
 
